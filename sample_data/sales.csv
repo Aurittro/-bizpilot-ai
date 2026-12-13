@@ -1,0 +1,121 @@
+date,order_id,customer_id,region,category,product,units_sold,unit_price,unit_cost,marketing_spend
+2025-01-01,ORD-1001,CUST-001,Dhaka,Electronics,Wireless Mouse,1,811.75,510,18
+2025-01-02,ORD-1002,CUST-012,Barishal,Home,Coffee Maker,4,3104.00,2200,31
+2025-01-03,ORD-1003,CUST-023,Sylhet,Electronics,USB Hub,2,935.75,570,44
+2025-01-04,ORD-1004,CUST-034,Khulna,Office,Backpack,5,1850.00,1100,57
+2025-01-05,ORD-1005,CUST-007,Rajshahi,Office,Notebook Set,3,324.80,140,70
+2025-01-06,ORD-1006,CUST-018,Chattogram,Home,Water Bottle,1,463.50,210,83
+2025-01-07,ORD-1007,CUST-029,Dhaka,Home,Desk Lamp,4,1254.00,720,21
+2025-01-08,ORD-1008,CUST-002,Barishal,Electronics,Keyboard,2,1384.75,900,34
+2025-01-09,ORD-1009,CUST-013,Sylhet,Electronics,Wireless Mouse,5,824.50,510,47
+2025-01-10,ORD-1010,CUST-024,Khulna,Electronics,Wireless Mouse,3,837.25,510,60
+2025-01-11,ORD-1011,CUST-035,Rajshahi,Home,Coffee Maker,1,3200.00,2200,73
+2025-01-12,ORD-1012,CUST-008,Chattogram,Electronics,USB Hub,4,964.25,570,86
+2025-01-13,ORD-1013,CUST-019,Dhaka,Office,Backpack,2,1905.50,1100,24
+2025-01-14,ORD-1014,CUST-030,Barishal,Office,Notebook Set,5,334.40,140,37
+2025-01-15,ORD-1015,CUST-003,Sylhet,Home,Water Bottle,3,429.75,210,50
+2025-01-16,ORD-1016,CUST-014,Khulna,Home,Desk Lamp,1,1164.00,720,63
+2025-01-17,ORD-1017,CUST-025,Rajshahi,Electronics,Keyboard,4,1428.25,900,76
+2025-01-18,ORD-1018,CUST-036,Chattogram,Electronics,Wireless Mouse,2,850.00,510,89
+2025-01-19,ORD-1019,CUST-009,Dhaka,Electronics,Wireless Mouse,5,862.75,510,27
+2025-01-20,ORD-1020,CUST-020,Barishal,Home,Coffee Maker,3,3296.00,2200,40
+2025-01-21,ORD-1021,CUST-031,Sylhet,Electronics,USB Hub,1,992.75,570,53
+2025-01-22,ORD-1022,CUST-004,Khulna,Office,Backpack,4,1766.75,1100,66
+2025-01-23,ORD-1023,CUST-015,Rajshahi,Office,Notebook Set,2,310.40,140,79
+2025-01-24,ORD-1024,CUST-026,Chattogram,Home,Water Bottle,5,443.25,210,92
+2025-01-25,ORD-1025,CUST-037,Dhaka,Home,Desk Lamp,3,1200.00,720,30
+2025-01-26,ORD-1026,CUST-010,Barishal,Electronics,Keyboard,1,1471.75,900,43
+2025-01-27,ORD-1027,CUST-021,Sylhet,Electronics,Wireless Mouse,4,875.50,510,56
+2025-01-28,ORD-1028,CUST-032,Khulna,Electronics,Wireless Mouse,2,888.25,510,69
+2025-01-29,ORD-1029,CUST-005,Rajshahi,Home,Coffee Maker,5,3056.00,2200,82
+2025-01-30,ORD-1030,CUST-016,Chattogram,Electronics,USB Hub,3,921.50,570,20
+2025-01-31,ORD-1031,CUST-027,Dhaka,Office,Backpack,1,1822.25,1100,33
+2025-02-01,ORD-1032,CUST-038,Barishal,Office,Notebook Set,4,320.00,140,46
+2025-02-02,ORD-1033,CUST-011,Sylhet,Home,Water Bottle,2,456.75,210,59
+2025-02-03,ORD-1034,CUST-022,Khulna,Home,Desk Lamp,5,1236.00,720,72
+2025-02-04,ORD-1035,CUST-033,Rajshahi,Electronics,Keyboard,3,1515.25,900,85
+2025-02-05,ORD-1036,CUST-006,Chattogram,Electronics,Wireless Mouse,1,811.75,510,23
+2025-02-06,ORD-1037,CUST-017,Dhaka,Electronics,Wireless Mouse,4,824.50,510,36
+2025-02-07,ORD-1038,CUST-028,Barishal,Home,Coffee Maker,2,3152.00,2200,49
+2025-02-08,ORD-1039,CUST-001,Sylhet,Electronics,USB Hub,5,950.00,570,62
+2025-02-09,ORD-1040,CUST-012,Khulna,Office,Backpack,3,1877.75,1100,75
+2025-02-10,ORD-1041,CUST-023,Rajshahi,Office,Notebook Set,1,329.60,140,88
+2025-02-11,ORD-1042,CUST-034,Chattogram,Home,Water Bottle,4,470.25,210,26
+2025-02-12,ORD-1043,CUST-007,Dhaka,Home,Desk Lamp,2,1146.00,720,39
+2025-02-13,ORD-1044,CUST-018,Barishal,Electronics,Keyboard,5,1406.50,900,52
+2025-02-14,ORD-1045,CUST-029,Sylhet,Electronics,Wireless Mouse,3,837.25,510,65
+2025-02-15,ORD-1046,CUST-002,Khulna,Electronics,Wireless Mouse,1,850.00,510,78
+2025-02-16,ORD-1047,CUST-013,Rajshahi,Home,Coffee Maker,4,3248.00,2200,91
+2025-02-17,ORD-1048,CUST-024,Chattogram,Electronics,USB Hub,2,978.50,570,29
+2025-02-18,ORD-1049,CUST-035,Dhaka,Office,Backpack,5,1933.25,1100,42
+2025-02-19,ORD-1050,CUST-008,Barishal,Office,Notebook Set,3,305.60,140,55
+2025-02-20,ORD-1051,CUST-019,Sylhet,Home,Water Bottle,1,436.50,210,68
+2025-02-21,ORD-1052,CUST-030,Khulna,Home,Desk Lamp,4,1182.00,720,81
+2025-02-22,ORD-1053,CUST-003,Rajshahi,Electronics,Keyboard,2,1450.00,900,19
+2025-02-23,ORD-1054,CUST-014,Chattogram,Electronics,Wireless Mouse,5,862.75,510,32
+2025-02-24,ORD-1055,CUST-025,Dhaka,Electronics,Wireless Mouse,3,875.50,510,45
+2025-02-25,ORD-1056,CUST-036,Barishal,Home,Coffee Maker,1,3344.00,2200,58
+2025-02-26,ORD-1057,CUST-009,Sylhet,Electronics,USB Hub,4,907.25,570,71
+2025-02-27,ORD-1058,CUST-020,Khulna,Office,Backpack,2,1794.50,1100,84
+2025-02-28,ORD-1059,CUST-031,Rajshahi,Office,Notebook Set,5,315.20,140,22
+2025-03-01,ORD-1060,CUST-004,Chattogram,Home,Water Bottle,3,450.00,210,35
+2025-03-02,ORD-1061,CUST-015,Dhaka,Home,Desk Lamp,1,1218.00,720,48
+2025-03-03,ORD-1062,CUST-026,Barishal,Electronics,Keyboard,4,1493.50,900,61
+2025-03-04,ORD-1063,CUST-037,Sylhet,Electronics,Wireless Mouse,2,888.25,510,74
+2025-03-05,ORD-1064,CUST-010,Khulna,Electronics,Wireless Mouse,5,811.75,510,87
+2025-03-06,ORD-1065,CUST-021,Rajshahi,Home,Coffee Maker,3,3104.00,2200,25
+2025-03-07,ORD-1066,CUST-032,Chattogram,Electronics,USB Hub,1,935.75,570,38
+2025-03-08,ORD-1067,CUST-005,Dhaka,Office,Backpack,4,1850.00,1100,51
+2025-03-09,ORD-1068,CUST-016,Barishal,Office,Notebook Set,2,324.80,140,64
+2025-03-10,ORD-1069,CUST-027,Sylhet,Home,Water Bottle,5,463.50,210,77
+2025-03-11,ORD-1070,CUST-038,Khulna,Home,Desk Lamp,3,1254.00,720,90
+2025-03-12,ORD-1071,CUST-011,Rajshahi,Electronics,Keyboard,1,1384.75,900,28
+2025-03-13,ORD-1072,CUST-022,Chattogram,Electronics,Wireless Mouse,4,824.50,510,41
+2025-03-14,ORD-1073,CUST-033,Dhaka,Electronics,Wireless Mouse,2,837.25,510,54
+2025-03-15,ORD-1074,CUST-006,Barishal,Home,Coffee Maker,5,3200.00,2200,67
+2025-03-16,ORD-1075,CUST-017,Sylhet,Electronics,USB Hub,3,964.25,570,80
+2025-03-17,ORD-1076,CUST-028,Khulna,Office,Backpack,1,1905.50,1100,18
+2025-03-18,ORD-1077,CUST-001,Rajshahi,Office,Notebook Set,4,334.40,140,31
+2025-03-19,ORD-1078,CUST-012,Chattogram,Home,Water Bottle,2,429.75,210,44
+2025-03-20,ORD-1079,CUST-023,Dhaka,Home,Desk Lamp,5,1164.00,720,57
+2025-03-21,ORD-1080,CUST-034,Barishal,Electronics,Keyboard,3,1428.25,900,70
+2025-03-22,ORD-1081,CUST-007,Sylhet,Electronics,Wireless Mouse,1,850.00,510,83
+2025-03-23,ORD-1082,CUST-018,Khulna,Electronics,Wireless Mouse,4,862.75,510,21
+2025-03-24,ORD-1083,CUST-029,Rajshahi,Home,Coffee Maker,2,3296.00,2200,34
+2025-03-25,ORD-1084,CUST-002,Chattogram,Electronics,USB Hub,5,992.75,570,47
+2025-03-26,ORD-1085,CUST-013,Dhaka,Office,Backpack,3,1766.75,1100,60
+2025-03-27,ORD-1086,CUST-024,Barishal,Office,Notebook Set,1,310.40,140,73
+2025-03-28,ORD-1087,CUST-035,Sylhet,Home,Water Bottle,4,443.25,210,86
+2025-03-29,ORD-1088,CUST-008,Khulna,Home,Desk Lamp,2,1200.00,720,24
+2025-03-30,ORD-1089,CUST-019,Rajshahi,Electronics,Keyboard,5,1471.75,900,37
+2025-03-31,ORD-1090,CUST-030,Chattogram,Electronics,Wireless Mouse,3,875.50,510,50
+2025-04-01,ORD-1091,CUST-003,Dhaka,Electronics,Wireless Mouse,1,888.25,510,63
+2025-04-02,ORD-1092,CUST-014,Barishal,Home,Coffee Maker,4,3056.00,2200,76
+2025-04-03,ORD-1093,CUST-025,Sylhet,Electronics,USB Hub,2,921.50,570,89
+2025-04-04,ORD-1094,CUST-036,Khulna,Office,Backpack,5,1822.25,1100,27
+2025-04-05,ORD-1095,CUST-009,Rajshahi,Office,Notebook Set,3,320.00,140,40
+2025-04-06,ORD-1096,CUST-020,Chattogram,Home,Water Bottle,1,456.75,210,53
+2025-04-07,ORD-1097,CUST-031,Dhaka,Home,Desk Lamp,4,1236.00,720,66
+2025-04-08,ORD-1098,CUST-004,Barishal,Electronics,Keyboard,2,1515.25,900,79
+2025-04-09,ORD-1099,CUST-015,Sylhet,Electronics,Wireless Mouse,5,811.75,510,92
+2025-04-10,ORD-1100,CUST-026,Khulna,Electronics,Wireless Mouse,3,824.50,510,30
+2025-04-11,ORD-1101,CUST-037,Rajshahi,Home,Coffee Maker,1,3152.00,2200,43
+2025-04-12,ORD-1102,CUST-010,Chattogram,Electronics,USB Hub,4,950.00,570,56
+2025-04-13,ORD-1103,CUST-021,Dhaka,Office,Backpack,2,1877.75,1100,69
+2025-04-14,ORD-1104,CUST-032,Barishal,Office,Notebook Set,5,329.60,140,82
+2025-04-15,ORD-1105,CUST-005,Sylhet,Home,Water Bottle,3,470.25,210,20
+2025-04-16,ORD-1106,CUST-016,Khulna,Home,Desk Lamp,1,1146.00,720,33
+2025-04-17,ORD-1107,CUST-027,Rajshahi,Electronics,Keyboard,4,1406.50,900,46
+2025-04-18,ORD-1108,CUST-038,Chattogram,Electronics,Wireless Mouse,2,837.25,510,59
+2025-04-19,ORD-1109,CUST-011,Dhaka,Electronics,Wireless Mouse,5,850.00,510,72
+2025-04-20,ORD-1110,CUST-022,Barishal,Home,Coffee Maker,3,3248.00,2200,85
+2025-04-21,ORD-1111,CUST-033,Sylhet,Electronics,USB Hub,1,978.50,570,23
+2025-04-22,ORD-1112,CUST-006,Khulna,Office,Backpack,4,1933.25,1100,36
+2025-04-23,ORD-1113,CUST-017,Rajshahi,Office,Notebook Set,2,305.60,140,49
+2025-04-24,ORD-1114,CUST-028,Chattogram,Home,Water Bottle,5,436.50,210,62
+2025-04-25,ORD-1115,CUST-001,Dhaka,Home,Desk Lamp,3,1182.00,720,75
+2025-04-26,ORD-1116,CUST-012,Barishal,Electronics,Keyboard,1,1450.00,900,88
+2025-04-27,ORD-1117,CUST-023,Sylhet,Electronics,Wireless Mouse,4,862.75,510,26
+2025-04-28,ORD-1118,CUST-034,Khulna,Electronics,Wireless Mouse,2,875.50,510,39
+2025-04-29,ORD-1119,CUST-007,Rajshahi,Home,Coffee Maker,5,3344.00,2200,52
+2025-04-30,ORD-1120,CUST-018,Chattogram,Electronics,USB Hub,3,907.25,570,65
